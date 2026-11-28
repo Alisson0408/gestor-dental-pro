@@ -1,0 +1,9 @@
+{"seed": 1128,
+ "capa": {"tag": "Orçamentos", "texto": "O paciente não desistiu do orçamento. Ninguém ligou de volta.", "destaque": "Ninguém ligou de volta.", "sub": "Follow-up no dia certo", "selo": "ORÇAMENTOS", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "O paciente não desistiu do orçamento. Ninguém ligou de volta.", "destaque": "Ninguém ligou de volta.", "size": 104, "dur": 3.8},
+ {"tipo": "barras", "tag": "Chance de fechar", "titulo": "O tempo decide o sim.", "destaque": "o sim.", "barras": [["Retomado em até 15 dias", "50% a 70%", 70, "green"], ["Depois de 30 dias", "menos de 10%", 10, "red"]], "nota": "Cada semana parado esfria o orçamento", "dur": 4.2},
+ {"tipo": "lista", "tag": "Por que o orçamento esfria", "titulo": "Quase nunca é o preço.", "destaque": "o preço.", "itens": ["“Vou pensar” sem data", "Orçamento na gaveta", "Ninguém sabe quem ligar", "Vergonha de insistir"], "cor": "red", "dur": 3.8},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Follow-up de hoje.", "destaque": "hoje.", "itens": [["📞", "Parado há 7 dias", "Ligar"], ["💬", "Retorno de 3 dias pronto", "Enviar"], ["✅", "Aprovado: parcelas geradas", "Ver"]], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Retome no dia certo.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
