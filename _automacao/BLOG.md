@@ -39,7 +39,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 2. Como reduzir faltas no consultório odontológico — 2026-11-26
 3. Mensagem de confirmação de consulta pelo WhatsApp: modelos que funcionam — 2026-11-27
 4. Follow-up de orçamento odontológico: quando e como retomar o paciente — 2026-11-28
-5. Como cobrar paciente inadimplente sem constrangimento
+5. Como cobrar paciente inadimplente sem constrangimento — 2026-11-29
 6. Custo da hora clínica: como calcular e por que ele muda tudo
 7. Vale a pena atender convênio odontológico? Como fazer a conta
 8. Glosa em convênio odontológico: principais motivos e como evitar
@@ -73,3 +73,4 @@ Registro de uso das cidades (uma por linha, `Cidade — AAAA-MM-DD`):
 Uberlândia (MG) — 2026-11-26
 Uberaba (MG) — 2026-11-27
 Araguari (MG) — 2026-11-28
+Patos de Minas (MG) — 2026-11-29
