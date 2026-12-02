@@ -40,7 +40,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 3. Mensagem de confirmação de consulta pelo WhatsApp: modelos que funcionam — 2026-11-27
 4. Follow-up de orçamento odontológico: quando e como retomar o paciente — 2026-11-28
 5. Como cobrar paciente inadimplente sem constrangimento — 2026-11-29
-6. Custo da hora clínica: como calcular e por que ele muda tudo
+6. Custo da hora clínica: como calcular e por que ele muda tudo — 2026-12-02
 7. Vale a pena atender convênio odontológico? Como fazer a conta
 8. Glosa em convênio odontológico: principais motivos e como evitar
 9. Fluxo de caixa do consultório odontológico: como prever o mês
@@ -74,3 +74,4 @@ Uberlândia (MG) — 2026-11-26
 Uberaba (MG) — 2026-11-27
 Araguari (MG) — 2026-11-28
 Patos de Minas (MG) — 2026-11-29
+Ituiutaba (MG) — 2026-12-02
