@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Custo da hora clínica","texto":"Sua hora clínica custa mais do que você pensa.","destaque":"mais do que você pensa.","size":110,"sub":"O cálculo certo em 3 passos e o erro que esconde prejuízo."},
+  {"tipo":"lista","tag":"Passo 1 · custos fixos do mês","titulo":"Some o que você paga mesmo sem atender:","itens":["Aluguel e condomínio","Equipe e encargos","Contador, luz, internet","Manutenção e sistema","Seu pró-labore"],"cor":"gold"},
+  {"tipo":"lista","tag":"Fica de fora da hora","titulo":"Isso entra depois, por procedimento:","itens":["Material (resina, anestésico)","Laboratório","Impostos e maquininha"],"cor":"red"},
+  {"tipo":"hook","tag":"Passo 2 · o erro mais comum","texto":"Divida pelas horas atendidas, não pelas horas abertas.","destaque":"horas atendidas,","size":96,"sub":"Faltas, buracos na agenda e intervalos reduzem as horas que geram receita."},
+  {"tipo":"barras","tag":"Passo 3 · a conta","titulo":"Mesmo custo, outra hora clínica:","barras":[["168 h abertas","R$ 102,98/h",75,"red"],["126 h atendidas","R$ 137,30/h",100,"gold"]],"nota":"Exemplo: R$ 17.300 de custos fixos/mês (com pró-labore), 75% de ocupação."},
+  {"tipo":"numero","tag":"Uma profilaxia de R$ 150","numero":"R$ 28,47","texto":"de lucro real. Não os R$ 51,35 que a conta errada mostra.","nota":"Exemplo: 40 min de cadeira + R$ 15 de material, 10% de impostos e cartão."},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A área de custos e preços mostra:","itens":["Custo da hora clínica","Lucro por procedimento","Preço mínimo","Preço x faixa da região"]},
+  {"tipo":"cta","titulo":"Preço certo começa no custo certo.","destaque":"custo certo","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
