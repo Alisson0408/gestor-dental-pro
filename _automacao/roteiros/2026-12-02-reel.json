@@ -1,0 +1,9 @@
+{"seed": 1202,
+ "capa": {"tag": "Novidade", "texto": "O atendimento acabou. A papelada ainda não.", "destaque": "A papelada ainda não.", "sub": "Documentos do atendimento em PDF", "selo": "DOCUMENTOS", "size": 110},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "O atendimento acabou. A papelada ainda não.", "destaque": "A papelada ainda não.", "size": 110, "dur": 3.6},
+ {"tipo": "lista", "tag": "Depois da cadeira", "titulo": "O que ainda é feito na mão.", "destaque": "na mão.", "itens": ["Receita escrita à caneta", "Atestado digitado no Word", "Declaração de comparecimento", "Orientação pós-operatória"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "Novo no Gestor Dental PRO", "titulo": "Sai pronto em PDF.", "destaque": "em PDF.", "itens": ["Receituário simples", "Antibiótico e controle especial", "Atestado: CID só se autorizado", "Pedido de exame e encaminhamento"], "dur": 4.4},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "E fica registrado sozinho.", "destaque": "sozinho.", "itens": [["📄", "Receituário gerado", "PDF"], ["🗂️", "Anotado na evolução clínica", "Ver"], ["✍️", "Termo pronto para assinar", "Assinar"]], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Menos papel. Mais cadeira.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
