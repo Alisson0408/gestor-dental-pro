@@ -41,7 +41,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 4. Follow-up de orçamento odontológico: quando e como retomar o paciente — 2026-11-28
 5. Como cobrar paciente inadimplente sem constrangimento — 2026-11-29
 6. Custo da hora clínica: como calcular e por que ele muda tudo — 2026-12-02
-7. Vale a pena atender convênio odontológico? Como fazer a conta
+7. Vale a pena atender convênio odontológico? Como fazer a conta — 2026-12-03
 8. Glosa em convênio odontológico: principais motivos e como evitar
 9. Fluxo de caixa do consultório odontológico: como prever o mês
 10. Quanto cobrar por uma restauração em resina
@@ -75,3 +75,4 @@ Uberaba (MG) — 2026-11-27
 Araguari (MG) — 2026-11-28
 Patos de Minas (MG) — 2026-11-29
 Ituiutaba (MG) — 2026-12-02
+Campinas (SP) — 2026-12-03
