@@ -1,0 +1,9 @@
+{"seed": 1203,
+ "capa": {"tag": "Convênios", "texto": "O convênio pagou menos. E ninguém foi conferir.", "destaque": "E ninguém foi conferir.", "sub": "Glosas e guias paradas por operadora", "selo": "CONVÊNIOS", "size": 104},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "O convênio pagou menos. E ninguém foi conferir.", "destaque": "E ninguém foi conferir.", "size": 104, "dur": 3.6},
+ {"tipo": "lista", "tag": "Onde o convênio come o lucro", "titulo": "O que passa batido.", "destaque": "passa batido.", "itens": ["Glosa que ninguém contesta", "Guia parada há +30 dias", "Prazo longo para receber", "Tabela abaixo do seu custo"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "No Gestor Dental PRO", "titulo": "Tudo à vista, por operadora.", "destaque": "por operadora.", "itens": ["Glosas por operadora", "Guias paradas +30 dias", "Custo real do procedimento", "Preço mínimo antes de aceitar"], "dur": 4.4},
+ {"tipo": "acoes", "tag": "Painel da manhã", "titulo": "E vira ação do dia.", "destaque": "ação do dia.", "itens": [["📋", "Guias paradas há +30 dias", "Cobrar"], ["⚠️", "Glosas para revisar", "Ver"], ["💰", "Procedimento abaixo do custo", "Ajustar"]], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Convênio bom é convênio conferido.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
