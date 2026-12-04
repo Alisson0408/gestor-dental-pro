@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Convênios e glosas","texto":"Guia glosada é atendimento que você pagou para fazer.","destaque":"você pagou para fazer.","size":100,"sub":"Os 7 motivos que mais se repetem e a rotina para evitar."},
+  {"tipo":"numero","tag":"R$ 12.000 em guias por mês","numero":"R$ 8.640","texto":"por ano a menos com 6% de glosa.","nota":"Exemplo. Com a glosa em 2%, a perda cai para R$ 2.880 por ano."},
+  {"tipo":"lista","tag":"Motivos 1 a 4","titulo":"Onde a guia costuma voltar:","itens":["Sem autorização prévia","Carteirinha ou carência","Radiografia ou foto faltando","Código, dente ou face errados"],"cor":"red"},
+  {"tipo":"lista","tag":"Motivos 5 a 7","titulo":"E mais três que custam caro:","itens":["Guia sem assinatura","Limite de frequência","Prazo de envio perdido"],"cor":"red"},
+  {"tipo":"checks","tag":"A rotina em 3 momentos","titulo":"Não deixe para o fim do mês:","itens":["Antes: elegibilidade e autorização","Durante: exames e assinatura","Depois: revisar guia e prazo","Todo mês: conferir o pagamento"]},
+  {"tipo":"hook","tag":"A guia foi glosada?","texto":"Glosa não é sentença final. Recorra no prazo.","destaque":"Recorra no prazo.","size":100,"sub":"Leia o motivo e junte a prova: radiografia, prontuário, autorização e guia assinada."},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A área de convênios mostra:","itens":["Glosas por operadora","Guias paradas há +30 dias","Enviado, pago e glosado","Evolução clínica que não se apaga"]},
+  {"tipo":"cta","titulo":"Glosa se previne com rotina, não com sorte.","destaque":"rotina,","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
