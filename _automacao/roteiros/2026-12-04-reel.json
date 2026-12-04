@@ -1,0 +1,9 @@
+{"seed": 1204,
+ "capa": {"tag": "Retorno", "texto": "Seu próximo paciente já está na sua ficha.", "destaque": "já está na sua ficha.", "sub": "Pacientes inativos voltam quando alguém chama", "selo": "RETORNO", "size": 104},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Seu próximo paciente já está na sua ficha.", "destaque": "já está na sua ficha.", "size": 104, "dur": 3.6},
+ {"tipo": "lista", "tag": "Por que ele sumiu", "titulo": "Ninguém chamou de volta.", "destaque": "de volta.", "itens": ["Terminou o tratamento e sumiu", "Revisão que ninguém lembrou", "Recepção sem tempo de ligar", "Agenda esperando gente nova"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "No Gestor Dental PRO", "titulo": "Quem sumiu aparece na tela.", "destaque": "na tela.", "itens": ["Retorno de pacientes inativos", "Lista de ações do dia", "Lista de espera e encaixe", "Confirmação pelo WhatsApp"], "dur": 4.4},
+ {"tipo": "acoes", "tag": "Painel da manhã", "titulo": "E vira ação do dia.", "destaque": "ação do dia.", "itens": [["🔁", "Pacientes sem retorno", "Chamar"], ["📅", "Horário vago na agenda", "Encaixar"], ["✅", "Consultas de amanhã", "Confirmar"]], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Paciente antigo também é paciente.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
