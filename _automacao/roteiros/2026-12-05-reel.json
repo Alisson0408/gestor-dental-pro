@@ -1,0 +1,9 @@
+{"seed": 1205,
+ "capa": {"tag": "Rotina do dono", "texto": "O buraco no caixa aparece só no fim do mês?", "destaque": "só no fim do mês?", "sub": "Olhe o dinheiro todo dia, não todo dia 30", "selo": "CAIXA", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "O buraco no caixa aparece só no fim do mês?", "destaque": "só no fim do mês?", "size": 100, "dur": 3.6},
+ {"tipo": "lista", "tag": "Onde o dinheiro some", "titulo": "Ninguém olhou a tempo.", "destaque": "a tempo.", "itens": ["Parcela vencida sem cobrança", "Orçamento parado +7 dias", "Falta que ninguém repôs", "Guia de convênio glosada"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "No Gestor Dental PRO", "titulo": "O caixa fica à vista todo dia.", "destaque": "todo dia.", "itens": ["Caixa diário", "Contas a receber", "Parcelas geradas sozinhas", "Painel dinheiro escapando"], "dur": 4.4},
+ {"tipo": "acoes", "tag": "Painel da manhã", "titulo": "E vira ação do dia.", "destaque": "ação do dia.", "itens": [["💸", "Parcelas vencidas", "Cobrar"], ["📋", "Orçamentos parados", "Retomar"], ["✅", "Consultas de amanhã", "Confirmar"]], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Dono que olha o caixa todo dia não leva susto.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
