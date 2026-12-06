@@ -1,0 +1,9 @@
+{"seed": 1206,
+ "capa": {"tag": "Preço e custo", "texto": "Sua restauração dá lucro ou só dá trabalho?", "destaque": "só dá trabalho?", "sub": "Preço bom começa no custo, não no vizinho", "selo": "PREÇO", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Sua restauração dá lucro ou só dá trabalho?", "destaque": "só dá trabalho?", "size": 100, "dur": 3.6},
+ {"tipo": "lista", "tag": "Preço no chute", "titulo": "O preço veio de onde?", "destaque": "de onde?", "itens": ["Copiado do vizinho", "Tabela antiga", "Medo de perder paciente", "Sem contar a hora clínica"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "No Gestor Dental PRO", "titulo": "Cada procedimento com conta feita.", "destaque": "conta feita.", "itens": ["Custo da hora clínica", "Lucro por procedimento", "Preço mínimo", "Faixa de preço da região"], "dur": 4.4},
+ {"tipo": "acoes", "tag": "Análise de mercado", "titulo": "E você vê onde ajustar.", "destaque": "onde ajustar.", "itens": [["📉", "Abaixo do custo", "Rever"], ["⚖️", "Abaixo da região", "Comparar"], ["✅", "Acima do mínimo", "Manter"]], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Preço certo começa no seu custo.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
