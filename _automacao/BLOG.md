@@ -44,7 +44,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 7. Vale a pena atender convênio odontológico? Como fazer a conta — 2026-12-03
 8. Glosa em convênio odontológico: principais motivos e como evitar — 2026-12-04
 9. Fluxo de caixa do consultório odontológico: como prever o mês — 2026-12-05
-10. Quanto cobrar por uma restauração em resina
+10. Quanto cobrar por uma restauração em resina — 2026-12-06
 11. Quanto cobrar por um tratamento de canal
 12. Quanto cobrar por um implante dentário
 13. Como montar a tabela de preços do consultório
@@ -78,3 +78,4 @@ Ituiutaba (MG) — 2026-12-02
 Campinas (SP) — 2026-12-03
 Piracicaba (SP) — 2026-12-04
 Limeira (SP) — 2026-12-05
+Americana (SP) — 2026-12-06
