@@ -1,0 +1,9 @@
+{"seed": 1207,
+ "capa": {"tag": "Mitos", "texto": "“Sistema é caro.” Caro é o que escapa.", "destaque": "Caro é o que escapa.", "sub": "Faça a conta antes de dizer que não cabe", "selo": "MITO", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "“Sistema é caro.” Caro é o que escapa.", "destaque": "Caro é o que escapa.", "size": 100, "dur": 3.6},
+ {"tipo": "numero", "tag": "Exemplo de cálculo", "numero": "R$ 7.794", "texto": "por mês perdidos só com faltas", "nota": "Exemplo: 60 consultas/semana, 12% de faltas, R$ 250 por consulta", "dur": 4.4},
+ {"tipo": "lista", "tag": "E ainda tem", "titulo": "O que escapa sem ninguém ver.", "destaque": "sem ninguém ver.", "itens": ["Orçamento parado +7 dias", "Parcela vencida sem cobrança", "Guia de convênio glosada", "Paciente que sumiu"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "Quanto custa olhar tudo isso?", "destaque": "olhar tudo isso?", "itens": ["A partir de R$ 129/mês", "Pago por Pix", "Sem fidelidade", "7 dias grátis, sem cartão"], "dur": 4.4},
+ {"tipo": "cta", "titulo": "Faça a conta antes de dizer que é caro.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
