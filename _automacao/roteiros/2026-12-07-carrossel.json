@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Preço do tratamento de canal","texto":"Canal de molar pelo preço do incisivo é desconto escondido.","destaque":"desconto escondido.","size":96,"sub":"A conta do preço por tipo de dente, em 4 passos."},
+  {"tipo":"lista","tag":"Por que o preço sai errado","titulo":"As armadilhas do canal:","itens":["Quase nunca é uma sessão só","O tipo de dente muda o tempo","Material mais caro do que parece","Sessão extra que ninguém cobrou"],"cor":"red"},
+  {"tipo":"checks","tag":"Passos 1 a 3","titulo":"Monte o custo direto:","itens":["1. Custo da sua hora clínica","2. Tempo de TODAS as sessões","3. Material por tratamento","Hora × minutos ÷ 60 + material"]},
+  {"tipo":"hook","tag":"Passo 4: a fórmula","texto":"Preço = custo ÷ (1 − imposto − cartão − margem)","destaque":"÷ (1 − imposto − cartão − margem)","size":84,"sub":"Imposto e taxa do cartão incidem sobre o preço. Por isso se divide, não se soma."},
+  {"tipo":"barras","tag":"Exemplo: hora clínica R$ 180","titulo":"Preço calculado por tipo de dente:","barras":[["Unirradicular","R$ 507,69",51,"gold"],["Birradicular","R$ 676,92",68,"gold"],["Multirradicular","R$ 1.000,00",100,"gold"]],"nota":"Exemplo: imposto 6%, cartão 4%, margem 25%. Seus números podem ser bem diferentes."},
+  {"tipo":"numero","tag":"Canal de molar cobrado a R$ 800","numero":"R$ 70","texto":"é o que sobra no mesmo exemplo.","nota":"Menos de 9% do valor, em vez dos 25% planejados. Com mais uma sessão de 60 min, vira prejuízo."},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A conta fica pronta:","itens":["Custo da hora clínica","Lucro por procedimento","Preço mínimo de cada um","Análise de mercado da região"]},
+  {"tipo":"cta","titulo":"Primeiro o seu custo. Depois o preço do mercado.","destaque":"seu custo.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
