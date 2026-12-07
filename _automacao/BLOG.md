@@ -45,7 +45,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 8. Glosa em convênio odontológico: principais motivos e como evitar — 2026-12-04
 9. Fluxo de caixa do consultório odontológico: como prever o mês — 2026-12-05
 10. Quanto cobrar por uma restauração em resina — 2026-12-06
-11. Quanto cobrar por um tratamento de canal
+11. Quanto cobrar por um tratamento de canal — 2026-12-07
 12. Quanto cobrar por um implante dentário
 13. Como montar a tabela de preços do consultório
 14. Prontuário odontológico: o que precisa ter e por quanto tempo guardar
@@ -79,3 +79,4 @@ Campinas (SP) — 2026-12-03
 Piracicaba (SP) — 2026-12-04
 Limeira (SP) — 2026-12-05
 Americana (SP) — 2026-12-06
+Sumaré (SP) — 2026-12-07
