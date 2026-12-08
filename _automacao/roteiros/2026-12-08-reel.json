@@ -1,0 +1,9 @@
+{"seed": 1208,
+ "capa": {"tag": "Orçamentos", "texto": "Orçamento de 30 dias é orçamento perdido.", "destaque": "orçamento perdido.", "sub": "O prazo que decide se o paciente fecha", "selo": "ORÇAMENTOS", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Orçamento de 30 dias é orçamento perdido.", "destaque": "orçamento perdido.", "size": 100, "dur": 3.6},
+ {"tipo": "barras", "tag": "Chance de fechar", "titulo": "O tempo joga contra você.", "barras": [["Retomado em até 15 dias", "50% a 70%", 70, "green"], ["Depois de 30 dias", "menos de 10%", 10, "red"]], "nota": "Orçamento retomado cedo fecha muito mais", "dur": 4.4},
+ {"tipo": "lista", "tag": "Na correria", "titulo": "Por que ninguém retoma?", "destaque": "ninguém retoma?", "itens": ["Orçamento fica na gaveta", "Ninguém sabe quem ligar", "Sem data para o retorno", "O paciente esfria"], "cor": "red", "dur": 4.0},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "O sistema lembra por você.", "destaque": "lembra por você.", "itens": ["Funil de orçamentos", "Follow-up: 3, 7, 15 e 30 dias", "Alerta de parado +7 dias", "Aprovou? Gera as parcelas"], "dur": 4.4},
+ {"tipo": "cta", "titulo": "Retome antes dos 15 dias.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
