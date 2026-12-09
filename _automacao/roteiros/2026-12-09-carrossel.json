@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Tabela de preços do consultório","texto":"Preço de cabeça e desconto sem regra é margem indo embora.","destaque":"margem indo embora.","size":92,"sub":"Como montar a sua tabela em 6 passos."},
+  {"tipo":"lista","tag":"Sinais de tabela no chute","titulo":"Reconhece algum?","itens":["Folha antiga que ninguém revisa","Preço copiado do vizinho","Cada recepção dá um desconto","Seu pró-labore fora da conta"],"cor":"red"},
+  {"tipo":"checks","tag":"Passos 1 e 2","titulo":"Comece pela sua lista:","itens":["1. Procedimentos que saem","Tempo real de cadeira","Material e laboratório","2. Hora clínica = fixos ÷ horas"]},
+  {"tipo":"numero","tag":"Exemplo: R$ 23.400 ÷ 130 horas","numero":"R$ 180","texto":"é o custo da hora clínica.","nota":"Use as horas que a cadeira realmente atende, não a agenda ideal."},
+  {"tipo":"barras","tag":"Passo 3: preço = custo ÷ 0,55","titulo":"Preço calculado no exemplo:","barras":[["Exodontia simples (40 min)","R$ 273",68,"gold"],["Profilaxia (45 min)","R$ 291",73,"gold"],["Restauração 1 face (60 min)","R$ 400",100,"gold"]],"nota":"Exemplo: hora R$ 180, impostos e taxas 15%, margem 30%. Seus números serão outros."},
+  {"tipo":"checks","tag":"Passos 4 a 6","titulo":"Feche a tabela:","itens":["4. Compare com a sua região","5. Desconto máximo por escrito","Nunca abaixo do preço piso","6. Revise pelo menos 1x por ano"]},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A tabela sai da conta:","itens":["Custo da hora clínica","Preço mínimo de cada um","Lucro por procedimento","Análise de mercado da região"]},
+  {"tipo":"cta","titulo":"Primeiro o piso. Depois a tabela.","destaque":"o piso.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
