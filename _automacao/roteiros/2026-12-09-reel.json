@@ -1,0 +1,9 @@
+{"seed": 1209,
+ "capa": {"tag": "Faltas", "texto": "Paciente faltou? A cadeira não precisa ficar vazia.", "destaque": "não precisa ficar vazia.", "sub": "Lista de espera e encaixe no mesmo dia", "selo": "FALTAS", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Paciente faltou? A cadeira não precisa ficar vazia.", "destaque": "não precisa ficar vazia.", "size": 96, "dur": 3.6},
+ {"tipo": "numero", "tag": "Pesquisa Conclínica", "numero": "42,2%", "texto": "das clínicas privadas têm dificuldade para confirmar consultas", "nota": "E o principal motivo de falta é o esquecimento", "dur": 4.2},
+ {"tipo": "lista", "tag": "Quando alguém falta", "titulo": "O horário vira prejuízo.", "destaque": "prejuízo.", "itens": ["Ninguém sabe quem chamar", "Recepção liga às cegas", "Quem queria vir, não sabe", "A hora clínica se perde"], "cor": "red", "dur": 4.2},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "A vaga já tem quem chamar.", "destaque": "quem chamar.", "itens": ["Lista de espera na agenda", "Encaixe no horário vago", "Confirmação por WhatsApp", "Mensagem pronta: só enviar"], "dur": 4.4},
+ {"tipo": "cta", "titulo": "Falta não precisa virar buraco.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
