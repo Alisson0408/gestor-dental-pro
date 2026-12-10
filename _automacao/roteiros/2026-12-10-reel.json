@@ -1,0 +1,9 @@
+{"seed": 1210,
+ "capa": {"tag": "Prontuário", "texto": "Seu prontuário ainda mora numa gaveta?", "destaque": "numa gaveta?", "sub": "Prontuário digital, seguro e no celular", "selo": "PRONTUÁRIO", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Seu prontuário ainda mora numa gaveta?", "destaque": "numa gaveta?", "size": 100, "dur": 3.6},
+ {"tipo": "lista", "tag": "Prontuário no papel", "titulo": "O risco fica com você.", "destaque": "com você.", "itens": ["Ficha que some ou molha", "Letra que ninguém entende", "Alergia esquecida", "Qualquer um lê tudo"], "cor": "red", "dur": 4.2},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "Prontuário completo e seguro.", "destaque": "e seguro.", "itens": ["Odontograma e anamnese", "Alerta de alergia", "Evolução não se apaga", "Termos em PDF p/ assinar"], "dur": 4.4},
+ {"tipo": "checks", "tag": "Segurança e LGPD", "titulo": "Cada um vê só o que deve.", "destaque": "o que deve.", "itens": ["Recepção não vê saúde", "Backup com um clique", "Servidores no Brasil", "Funciona no celular"], "dur": 4.2},
+ {"tipo": "cta", "titulo": "Tire o prontuário da gaveta.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
