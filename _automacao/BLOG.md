@@ -48,7 +48,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 11. Quanto cobrar por um tratamento de canal — 2026-12-07
 12. Quanto cobrar por um implante dentário — 2026-12-08
 13. Como montar a tabela de preços do consultório — 2026-12-09
-14. Prontuário odontológico: o que precisa ter e por quanto tempo guardar
+14. Prontuário odontológico: o que precisa ter e por quanto tempo guardar — 2026-12-10
 15. Termo de consentimento (TCLE) na odontologia: para que serve
 16. LGPD no consultório odontológico: o básico que todo dentista precisa fazer
 17. Atestado odontológico: como emitir corretamente
@@ -82,3 +82,4 @@ Americana (SP) — 2026-12-06
 Sumaré (SP) — 2026-12-07
 Jundiaí (SP) — 2026-12-08
 Ribeirão Preto (SP) — 2026-12-09
+Franca (SP) — 2026-12-10
