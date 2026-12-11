@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Termo de consentimento (TCLE)","texto":"Seu paciente assinou. Mas ele foi esclarecido?","destaque":"foi esclarecido?","size":96,"sub":"O que um bom TCLE precisa ter."},
+  {"tipo":"lista","tag":"Erros que enfraquecem o termo","titulo":"Reconhece algum?","itens":["Um texto genérico para tudo","Assinado no meio do tratamento","Linguagem técnica demais","Folha solta, longe da ficha"],"cor":"red"},
+  {"tipo":"checks","tag":"O que o termo precisa ter (1)","titulo":"Específico do caso:","itens":["Paciente e profissional (CRO)","Tratamento em palavras simples","Alternativas, inclusive não tratar","Riscos, com honestidade"]},
+  {"tipo":"checks","tag":"O que o termo precisa ter (2)","titulo":"E não esqueça:","itens":["Cuidados do paciente","Espaço para dúvidas","Direito de desistir","Data e assinaturas ANTES"]},
+  {"tipo":"numero","tag":"Exemplo: 20 termos/mês, 7 min a menos","numero":"R$ 420","texto":"de tempo clínico por mês com modelos prontos.","nota":"Exemplo do artigo: hora clínica de R$ 180. Faça a conta com os seus números."},
+  {"tipo":"checks","tag":"Na rotina","titulo":"Organize assim:","itens":["Um modelo por procedimento","Revise com advogado/CRO","Explique antes de entregar","Arquive junto do prontuário"]},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"O termo mora na ficha:","itens":["Termos em PDF para assinar","Prontuário com odontograma","Evolução que não se apaga","Dados em servidores no Brasil"]},
+  {"tipo":"cta","titulo":"Termo bom é termo explicado.","destaque":"explicado.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
