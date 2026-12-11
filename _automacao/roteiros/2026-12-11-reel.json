@@ -1,0 +1,9 @@
+{"seed": 1211,
+ "capa": {"tag": "Cobrança", "texto": "Cobrar paciente te deixa sem graça?", "destaque": "sem graça?", "sub": "Cobrança educada, sem constrangimento", "selo": "INADIMPLÊNCIA", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Cobrar paciente te deixa sem graça?", "destaque": "sem graça?", "size": 100, "dur": 3.6},
+ {"tipo": "numero", "tag": "Inadimplência", "numero": "6,7%", "texto": "é a média de inadimplência em consultórios", "nota": "Parcela esquecida é dinheiro que não volta", "dur": 4.2},
+ {"tipo": "lista", "tag": "Cobrança no improviso", "titulo": "Assim a parcela escapa.", "destaque": "escapa.", "itens": ["Vencimento que ninguém viu", "Recepção com vergonha", "Caderno desatualizado", "Cobrança só no fim do mês"], "cor": "red", "dur": 4.2},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "Cobrança sem constrangimento.", "destaque": "sem constrangimento.", "itens": ["Parcelas geradas sozinhas", "Vencidas no painel", "Mensagem educada no WhatsApp", "Caixa diário em dia"], "dur": 4.4},
+ {"tipo": "cta", "titulo": "Cobre sem ficar sem graça.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.8}
+]}
