@@ -1,0 +1,87 @@
+{
+ "seed": 1212,
+ "capa": {
+  "tag": "Rotina do dono",
+  "texto": "Seu dia começa com um plano ou com um susto?",
+  "destaque": "com um susto?",
+  "sub": "A lista de ações do dia, pronta no sistema",
+  "selo": "ROTINA DO DONO",
+  "size": 96
+ },
+ "cenas": [
+  {
+   "tipo": "hook",
+   "tag": "🦷 Para dentistas",
+   "texto": "Seu dia começa com um plano ou com um susto?",
+   "destaque": "com um susto?",
+   "size": 96,
+   "dur": 3.2
+  },
+  {
+   "tipo": "lista",
+   "tag": "Sem lista do dia",
+   "titulo": "O susto aparece tarde.",
+   "destaque": "tarde.",
+   "itens": [
+    "Paciente que esqueceu",
+    "Orçamento sem retorno",
+    "Parcela que venceu",
+    "Guia parada no convênio"
+   ],
+   "cor": "red",
+   "dur": 3.5
+  },
+  {
+   "tipo": "numero",
+   "tag": "Faltas",
+   "numero": "Esquecimento",
+   "texto": "é o principal motivo de falta",
+   "nota": "Confirmar antes evita a cadeira vazia",
+   "dur": 3.2
+  },
+  {
+   "tipo": "acoes",
+   "tag": "Gestor Dental PRO",
+   "titulo": "Todo dia, a lista do que fazer.",
+   "destaque": "do que fazer.",
+   "itens": [
+    [
+     "📅",
+     "Confirmar consultas de amanhã",
+     "WhatsApp"
+    ],
+    [
+     "💬",
+     "Orçamento parado há 7 dias",
+     "Enviar"
+    ],
+    [
+     "⚠️",
+     "Parcela vencida",
+     "Cobrar"
+    ]
+   ],
+   "dur": 3.7
+  },
+  {
+   "tipo": "checks",
+   "tag": "Equipe no mesmo plano",
+   "titulo": "Cada um vê o que precisa.",
+   "destaque": "o que precisa.",
+   "itens": [
+    "Perfis: dono, dentista, recepção",
+    "Recepção sem dados de saúde",
+    "Funciona no celular",
+    "Manual dentro do sistema"
+   ],
+   "dur": 3.7
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Comece o dia no controle.",
+   "sub": "Diagnóstico grátis do seu consultório em 1 minuto",
+   "botao": "Manda SISTEMA no Direct",
+   "dur": 3.3
+  }
+ ]
+}
