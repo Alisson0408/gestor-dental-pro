@@ -1,0 +1,19 @@
+{
+ "seed": 1313,
+ "capa": {
+  "tag": "Bastidores do sistema",
+  "texto": "O material acabou. Justo no meio da agenda?",
+  "destaque": "no meio da agenda?",
+  "sub": "Estoque com alerta de mínimo, no sistema",
+  "selo": "ESTOQUE",
+  "size": 96
+ },
+ "cenas": [
+  {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "O material acabou. Justo no meio da agenda?", "destaque": "no meio da agenda?", "size": 96, "dur": 3.2},
+  {"tipo": "lista", "tag": "Estoque na memória", "titulo": "Ninguém avisou que acabou.", "destaque": "que acabou.", "itens": ["Compra às pressas", "Consulta remarcada", "Paciente esperando", "Dono apagando incêndio"], "cor": "red", "dur": 3.5},
+  {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "O sistema avisa antes.", "destaque": "antes.", "itens": [["📦", "Anestésico abaixo do mínimo", "Repor"], ["🧤", "Luvas abaixo do mínimo", "Repor"], ["📅", "Confirmar consultas de amanhã", "WhatsApp"]], "dur": 3.8},
+  {"tipo": "hook", "tag": "Na prática", "texto": "Quem lembra de repor é a lista, não a sua memória.", "destaque": "não a sua memória.", "size": 88, "dur": 3.2},
+  {"tipo": "checks", "tag": "Tudo no mesmo lugar", "titulo": "Estoque junto da agenda.", "destaque": "da agenda.", "itens": ["Alerta de estoque mínimo", "Agenda com confirmação", "Funciona no celular", "Backup com um clique"], "dur": 3.6},
+  {"tipo": "cta", "titulo": "Reponha antes de faltar.", "sub": "Teste grátis por 7 dias, sem cartão", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+ ]
+}
