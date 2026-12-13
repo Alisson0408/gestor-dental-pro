@@ -51,7 +51,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 14. Prontuário odontológico: o que precisa ter e por quanto tempo guardar — 2026-12-10
 15. Termo de consentimento (TCLE) na odontologia: para que serve — 2026-12-11
 16. LGPD no consultório odontológico: o básico que todo dentista precisa fazer — 2026-12-12
-17. Atestado odontológico: como emitir corretamente
+17. Atestado odontológico: como emitir corretamente — 2026-12-13
 18. Receituário odontológico: tipos de receita que o dentista emite
 19. Como aumentar a taxa de aprovação de orçamentos
 20. Parcelamento de tratamento odontológico: como oferecer sem perder dinheiro
@@ -85,3 +85,4 @@ Ribeirão Preto (SP) — 2026-12-09
 Franca (SP) — 2026-12-10
 São José do Rio Preto (SP) — 2026-12-11
 Goiânia (GO) — 2026-12-12
+Anápolis (GO) — 2026-12-13
