@@ -1,0 +1,19 @@
+{
+ "seed": 1414,
+ "capa": {
+  "tag": "Convênios e glosas",
+  "texto": "Você sabe quanto o convênio ainda te deve?",
+  "destaque": "ainda te deve?",
+  "sub": "Guias e glosas por operadora, no sistema",
+  "selo": "CONVÊNIOS",
+  "size": 96
+ },
+ "cenas": [
+  {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Você sabe quanto o convênio ainda te deve?", "destaque": "ainda te deve?", "size": 96, "dur": 3.2},
+  {"tipo": "lista", "tag": "Convênio no escuro", "titulo": "A guia some no meio do caminho.", "destaque": "no meio do caminho.", "itens": ["Guia parada sem resposta", "Glosa que ninguém recorre", "Repasse sem conferência", "Atendimento feito, não pago"], "cor": "red", "dur": 3.6},
+  {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "O sistema mostra o que travou.", "destaque": "o que travou.", "itens": [["📄", "Guias paradas há +30 dias", "Cobrar"], ["⚠️", "Glosas por operadora", "Recorrer"], ["💰", "Parcelas vencidas", "WhatsApp"]], "dur": 3.8},
+  {"tipo": "hook", "tag": "Na prática", "texto": "Atendeu pelo convênio? Confira até o dinheiro entrar.", "destaque": "até o dinheiro entrar.", "size": 86, "dur": 3.3},
+  {"tipo": "checks", "tag": "Tudo no mesmo lugar", "titulo": "Convênio junto do financeiro.", "destaque": "do financeiro.", "itens": ["Glosas por operadora", "Guias paradas +30 dias", "Contas a receber", "Funciona no celular"], "dur": 3.6},
+  {"tipo": "cta", "titulo": "Não trabalhe de graça para o convênio.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.4}
+ ]
+}
