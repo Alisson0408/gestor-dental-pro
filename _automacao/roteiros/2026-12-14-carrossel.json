@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Receituário odontológico","texto":"A farmácia recusou a receita. E o paciente voltou.","destaque":"o paciente voltou.","size":92,"sub":"O que toda receita precisa ter."},
+  {"tipo":"checks","tag":"Os 3 tipos no consultório","titulo":"Cada um tem regra própria:","itens":["Simples: uma via","Antibiótico: duas vias","Controle especial: duas vias","Confirme a lista no seu CRO"]},
+  {"tipo":"checks","tag":"Toda receita precisa ter (1)","titulo":"Identificação completa:","itens":["Seu nome e CRO com o estado","Endereço e telefone","Nome completo do paciente","Data de emissão"]},
+  {"tipo":"checks","tag":"Toda receita precisa ter (2)","titulo":"E sem abreviação:","itens":["Medicamento e concentração","Quantidade a dispensar","Modo de uso por extenso","Sua assinatura"]},
+  {"tipo":"lista","tag":"Erros que geram retrabalho","titulo":"Reconhece algum?","itens":["Letra ilegível","Data ausente ou errada","Uma via quando eram duas","Nenhuma cópia no prontuário"],"cor":"red"},
+  {"tipo":"numero","tag":"Exemplo: 15 receitas/semana, 3 min a menos","numero":"3 h/mês","texto":"de cadeira livre com modelos prontos.","nota":"Exemplo do artigo: com hora clínica de R$ 200, são R$ 600/mês. Faça a conta com os seus números."},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A receita sai da ficha:","itens":["Receituário simples em PDF","Antibiótico e controle especial","Registrada sozinha na evolução","Atestado e pós-operatório"]},
+  {"tipo":"cta","titulo":"Receita completa não volta.","destaque":"não volta.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
