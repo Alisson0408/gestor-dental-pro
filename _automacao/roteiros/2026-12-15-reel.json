@@ -1,0 +1,10 @@
+{"seed": 1512,
+ "capa": {"tag": "Mitos da gestão", "texto": "“Minha recepcionista não vai usar.” Será?", "destaque": "Será?", "sub": "Sistema feito para a rotina da recepção", "selo": "MITOS", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "“Minha recepcionista não vai usar.” Será?", "destaque": "Será?", "size": 96, "dur": 3.2},
+ {"tipo": "lista", "tag": "O medo é real", "titulo": "Sistema complicado ninguém usa.", "destaque": "ninguém usa.", "itens": ["Tela cheia de menus", "Treinamento que não acaba", "Só funciona no computador", "Volta tudo para o caderno"], "cor": "red", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "A recepção abre e já sabe o que fazer.", "destaque": "o que fazer.", "itens": [["✅", "Confirmar consultas de amanhã", "WhatsApp"], ["📅", "Horário vago na agenda", "Encaixar"], ["💬", "Orçamento parado +7 dias", "Retomar"]], "dur": 3.8},
+ {"tipo": "hook", "tag": "Na prática", "texto": "A mensagem vem pronta. Ela só clica em enviar.", "destaque": "só clica em enviar.", "size": 86, "dur": 3.3},
+ {"tipo": "checks", "tag": "Feito para a equipe", "titulo": "Cada um vê o que precisa.", "destaque": "o que precisa.", "itens": ["Perfis: dono, dentista, recepção", "Recepção não vê dados de saúde", "Manual completo no sistema", "Funciona no celular"], "dur": 3.8},
+ {"tipo": "cta", "titulo": "Fácil para a recepção. Claro para você.", "sub": "Teste grátis por 7 dias, sem cartão", "botao": "Manda SISTEMA no Direct", "dur": 3.2}
+]}
