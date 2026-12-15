@@ -53,7 +53,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 16. LGPD no consultório odontológico: o básico que todo dentista precisa fazer — 2026-12-12
 17. Atestado odontológico: como emitir corretamente — 2026-12-13
 18. Receituário odontológico: tipos de receita que o dentista emite — 2026-12-14
-19. Como aumentar a taxa de aprovação de orçamentos
+19. Como aumentar a taxa de aprovação de orçamentos — 2026-12-15
 20. Parcelamento de tratamento odontológico: como oferecer sem perder dinheiro
 21. Como trazer de volta pacientes que sumiram (retorno e recall)
 22. Lista de espera: como preencher horários vagos na agenda
@@ -87,3 +87,4 @@ São José do Rio Preto (SP) — 2026-12-11
 Goiânia (GO) — 2026-12-12
 Anápolis (GO) — 2026-12-13
 Belo Horizonte (MG) — 2026-12-14
+Contagem (MG) — 2026-12-15
