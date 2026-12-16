@@ -1,0 +1,10 @@
+{"seed": 1612,
+ "capa": {"tag": "Retorno de pacientes", "texto": "Quando você chamou um paciente antigo pela última vez?", "destaque": "pela última vez?", "sub": "Paciente inativo volta quando alguém lembra dele", "selo": "RETORNO", "size": 92},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Quando você chamou um paciente antigo pela última vez?", "destaque": "pela última vez?", "size": 92, "dur": 3.4},
+ {"tipo": "lista", "tag": "O que costuma acontecer", "titulo": "A ficha fica. O paciente some.", "destaque": "O paciente some.", "itens": ["Fichas antigas na gaveta", "Ninguém sabe quem sumiu", "Recepção sem tempo de procurar", "Só espera paciente novo"], "cor": "red", "dur": 3.5},
+ {"tipo": "hook", "tag": "Na prática", "texto": "Quem já confiou em você é o mais fácil de voltar.", "destaque": "o mais fácil de voltar.", "size": 86, "dur": 3.3},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Quem sumiu vira ação do dia.", "destaque": "ação do dia.", "itens": [["🔁", "Pacientes inativos", "Chamar"], ["💬", "Mensagem pronta no WhatsApp", "Enviar"], ["📅", "Horário vago na agenda", "Encaixar"]], "dur": 3.7},
+ {"tipo": "checks", "tag": "Tudo no mesmo lugar", "titulo": "Do retorno à agenda.", "destaque": "à agenda.", "itens": ["Retorno de pacientes inativos", "Agenda com confirmação", "Lista de espera e encaixe", "Funciona no celular"], "dur": 3.5},
+ {"tipo": "cta", "titulo": "Seu próximo retorno já é seu paciente.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
