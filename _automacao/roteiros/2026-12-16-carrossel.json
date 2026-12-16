@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Parcelamento de tratamento","texto":"“Dá para parcelar?” Você disse sim antes de fazer a conta.","destaque":"antes de fazer a conta.","size":88,"sub":"O parcelamento tem custo. E ele sai da sua margem."},
+  {"tipo":"barras","tag":"Exemplo: tratamento de R$ 3.000","titulo":"Custo de R$ 1.600. Quanto sobra?","barras":[["À vista (Pix)","R$ 1.400 de margem",100,"green"],["10x no cartão (taxa 12%)","R$ 1.040 de margem",74,"red"]],"nota":"Exemplo do artigo: R$ 360 a menos, cerca de 26% da margem. Refaça com a taxa da sua maquininha."},
+  {"tipo":"lista","tag":"Cada forma tem um preço","titulo":"Cartão ou boleto?","itens":["Cartão: risco da operadora, taxa sua","Boleto: sem taxa, risco seu","Entrada + parcelas: menos risco","Por etapa: nunca fica à frente"],"cor":"gold"},
+  {"tipo":"checks","tag":"Sua política, antes da pergunta","titulo":"Decida as regras uma vez:","itens":["Máximo de parcelas por faixa","Parcela mínima","Quem paga a taxa","Entrada no boleto próprio","Tudo por escrito no plano"]},
+  {"tipo":"numero","tag":"Repassar a taxa: a conta certa","numero":"÷ (1 − taxa)","texto":"Preço a prazo = preço à vista ÷ (1 − taxa). Não é preço + taxa.","nota":"Exemplo do artigo: R$ 3.000 ÷ 0,88 ≈ R$ 3.409. Somando só 12% (R$ 3.360), você recebe ≈ R$ 2.957."},
+  {"tipo":"lista","tag":"Na hora de falar com o paciente","titulo":"Combine sem constrangimento:","itens":["Opções junto com o orçamento","Mostre parcela e total","No máximo 2 ou 3 opções","Regra não se negocia no balcão"],"cor":"green"},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"Parcela não some no caderno:","itens":["Orçamento aprovado gera parcelas","Contas a receber por paciente","Parcelas vencidas no painel","Cobrança educada pelo WhatsApp"]},
+  {"tipo":"cta","titulo":"Parcele sem pagar a conta sozinho.","destaque":"sem pagar a conta sozinho.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
