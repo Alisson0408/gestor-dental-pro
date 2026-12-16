@@ -54,7 +54,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 17. Atestado odontológico: como emitir corretamente — 2026-12-13
 18. Receituário odontológico: tipos de receita que o dentista emite — 2026-12-14
 19. Como aumentar a taxa de aprovação de orçamentos — 2026-12-15
-20. Parcelamento de tratamento odontológico: como oferecer sem perder dinheiro
+20. Parcelamento de tratamento odontológico: como oferecer sem perder dinheiro — 2026-12-16
 21. Como trazer de volta pacientes que sumiram (retorno e recall)
 22. Lista de espera: como preencher horários vagos na agenda
 23. Controle de estoque no consultório odontológico
@@ -88,3 +88,4 @@ Goiânia (GO) — 2026-12-12
 Anápolis (GO) — 2026-12-13
 Belo Horizonte (MG) — 2026-12-14
 Contagem (MG) — 2026-12-15
+Juiz de Fora (MG) — 2026-12-16
