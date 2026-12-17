@@ -1,0 +1,10 @@
+{"seed": 1712,
+ "capa": {"tag": "Orçamentos parados", "texto": "Você mandou o orçamento. E depois, silêncio?", "destaque": "E depois, silêncio?", "sub": "Orçamento sem retorno marcado esfria sozinho", "selo": "ORÇAMENTOS", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Você mandou o orçamento. E depois, silêncio?", "destaque": "E depois, silêncio?", "size": 96, "dur": 3.4},
+ {"tipo": "lista", "tag": "O que costuma acontecer", "titulo": "O paciente disse “vou pensar”.", "destaque": "“vou pensar”.", "itens": ["Ninguém anota quando ligar", "Retomar parece insistência", "O orçamento vai pra gaveta", "Um mês depois, esfriou"], "cor": "red", "dur": 3.6},
+ {"tipo": "numero", "tag": "O tempo pesa", "numero": "15 dias", "texto": "Retomado até aqui: 50% a 70% de chance de fechar.", "nota": "Depois de 30 dias: menos de 10%.", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "O retorno já vem marcado.", "destaque": "já vem marcado.", "itens": [["📞", "Follow-up de 3 dias", "Chamar"], ["💬", "Follow-up de 7 dias", "Enviar"], ["📋", "Follow-up de 15 dias", "Retomar"], ["⏳", "Follow-up de 30 dias", "Última"]], "dur": 3.8},
+ {"tipo": "checks", "tag": "Funil de orçamentos", "titulo": "Do “vou pensar” ao “sim”.", "destaque": "ao “sim”.", "itens": ["Parados +7 dias no painel", "Follow-up em 3, 7, 15 e 30 dias", "Aprovado gera parcelas sozinho", "Funciona no celular"], "dur": 3.6},
+ {"tipo": "cta", "titulo": "Orçamento bom é orçamento retomado.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
