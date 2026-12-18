@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Lista de espera no consultório","texto":"O paciente desmarcou às 13h. A cadeira das 14h vai ficar vazia?","destaque":"vai ficar vazia?","size":86,"sub":"Desmarcação acontece. Cadeira vazia é escolha."},
+  {"tipo":"lista","tag":"Lista de espera de verdade","titulo":"Ela responde em 1 minuto:","itens":["Quem pode vir agora?","Quem precisa vir antes?","Quanto tempo de cadeira cabe?"],"cor":"gold"},
+  {"tipo":"checks","tag":"Quem entra na lista","titulo":"Não é qualquer um:","itens":["Quem pediu para antecipar","Tratamento em andamento","Retorno ou revisão pendente","Orçamento aprovado sem data","Quem tem horário flexível"]},
+  {"tipo":"lista","tag":"Anote de cada paciente","titulo":"Para achar a pessoa certa:","itens":["WhatsApp que ela usa","Procedimento e tempo","Dias e períodos livres","Aviso mínimo para chegar","Prioridade"],"cor":"green"},
+  {"tipo":"numero","tag":"Quanto vale um horário preenchido","numero":"R$ 1.500/mês","texto":"Exemplo: 12 desmarcações no mês, metade preenchida, R$ 250 por atendimento.","nota":"Exemplo ilustrativo do artigo (R$ 18.000 em um ano). Faça a conta com os seus números."},
+  {"tipo":"lista","tag":"Erros que esvaziam a lista","titulo":"Evite:","itens":["Lista desatualizada","Sem disponibilidade anotada","Ignorar o tempo de cadeira","Lista só na cabeça de alguém"],"cor":"red"},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"Vagou? Já sabe quem chamar:","itens":["Lista de espera e encaixe","Agenda com confirmação","Mensagem pronta no WhatsApp","Faltas no painel da manhã"]},
+  {"tipo":"cta","titulo":"Horário vago não precisa virar cadeira vazia.","destaque":"virar cadeira vazia.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
