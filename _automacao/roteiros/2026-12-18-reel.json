@@ -1,0 +1,10 @@
+{"seed": 1812,
+ "capa": {"tag": "Equipe e recepção", "texto": "Sua recepção vê o prontuário dos pacientes?", "destaque": "vê o prontuário", "sub": "Cada pessoa da equipe vê só o que precisa", "selo": "EQUIPE", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Sua recepção vê o prontuário dos pacientes?", "destaque": "vê o prontuário", "size": 96, "dur": 3.4},
+ {"tipo": "lista", "tag": "Quando todo mundo vê tudo", "titulo": "Um login só para a equipe inteira.", "destaque": "para a equipe inteira.", "itens": ["Dados de saúde à vista", "Ninguém sabe quem mexeu", "Senha anotada no balcão", "Prontuário sem proteção"], "cor": "red", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Cada um no seu perfil.", "destaque": "no seu perfil.", "itens": [["👑", "Dono: vê tudo", "Total"], ["🦷", "Dentista: prontuário", "Clínico"], ["📅", "Recepção: agenda e caixa", "Sem saúde"]], "dur": 3.8},
+ {"tipo": "checks", "tag": "Prontuário protegido", "titulo": "Segurança sem complicação.", "destaque": "sem complicação.", "itens": ["Recepção não vê dados de saúde", "Evolução não pode ser apagada", "Backup com um clique", "Dados em servidores no Brasil"], "dur": 3.8},
+ {"tipo": "hook", "tag": "Na rotina", "texto": "A recepção agenda e cobra. O clínico fica com quem é do clínico.", "destaque": "quem é do clínico.", "size": 80, "dur": 3.4},
+ {"tipo": "cta", "titulo": "Cada um vê só o que precisa.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
