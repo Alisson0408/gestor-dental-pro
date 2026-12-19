@@ -1,0 +1,10 @@
+{"seed": 1912,
+ "capa": {"tag": "Preço e custo", "texto": "Abaixo de qual preço você trabalha de graça?", "destaque": "trabalha de graça?", "sub": "Todo procedimento tem um preço mínimo", "selo": "PREÇO MÍNIMO", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Abaixo de qual preço você trabalha de graça?", "destaque": "trabalha de graça?", "size": 96, "dur": 3.4},
+ {"tipo": "lista", "tag": "Preço sem conta", "titulo": "Quando o preço sai “de cabeça”.", "destaque": "“de cabeça”.", "itens": ["Copia a tabela do vizinho", "Desconto sem limite", "Hora clínica sem custo", "Lucro que ninguém mede"], "cor": "red", "dur": 3.6},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "A conta pronta para você.", "destaque": "pronta para você.", "itens": ["Custo da sua hora clínica", "Lucro por procedimento", "Preço mínimo de cada um", "Comparação com a região"], "dur": 3.8},
+ {"tipo": "acoes", "tag": "Análise de mercado", "titulo": "Cada preço no seu lugar.", "destaque": "no seu lugar.", "itens": [["💰", "Preço x custo real", "Lucro"], ["📍", "Preço x faixa da região", "Mercado"], ["🦷", "Visão do comissionado", "Dentista"]], "dur": 3.8},
+ {"tipo": "hook", "tag": "Antes do desconto", "texto": "Saber o seu mínimo é saber até onde dá para negociar.", "destaque": "até onde dá para negociar.", "size": 80, "dur": 3.4},
+ {"tipo": "cta", "titulo": "Descubra o seu preço mínimo.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
