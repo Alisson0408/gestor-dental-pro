@@ -1,0 +1,10 @@
+{"seed": 2012,
+ "capa": {"tag": "Bastidores do sistema", "texto": "Onde o seu dinheiro está escapando hoje?", "destaque": "escapando hoje?", "sub": "O painel que abre o dia do dentista", "selo": "DINHEIRO ESCAPANDO", "size": 104},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Onde o seu dinheiro está escapando hoje?", "destaque": "escapando hoje?", "size": 104, "dur": 3.3},
+ {"tipo": "lista", "tag": "O que ninguém soma", "titulo": "O que ficou para trás não avisa.", "destaque": "não avisa.", "itens": ["Falta sem encaixe", "Orçamento parado +7 dias", "Parcela vencida", "Glosa sem recurso"], "cor": "red", "dur": 3.6},
+ {"tipo": "numero", "tag": "Inadimplência", "numero": "6,7%", "texto": "é a média de inadimplência em consultórios.", "nota": "E ela só aparece quando alguém olha.", "dur": 3.4},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "Um painel abre o seu dia.", "destaque": "abre o seu dia.", "itens": ["Faltas e encaixes", "Orçamentos parados", "Parcelas vencidas", "Glosas por operadora"], "dur": 3.7},
+ {"tipo": "acoes", "tag": "Lista de ações do dia", "titulo": "Cada vazamento vira uma ação.", "destaque": "vira uma ação.", "itens": [["📅", "Encaixe da lista de espera", "Encaixar"], ["💬", "Follow-up do orçamento", "WhatsApp"], ["⚠️", "Parcela vencida", "Cobrar"]], "dur": 3.8},
+ {"tipo": "cta", "titulo": "Veja o vazamento antes do fim do mês.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
