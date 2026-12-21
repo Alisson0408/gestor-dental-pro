@@ -1,0 +1,10 @@
+{"seed": 2112,
+ "capa": {"tag": "Inadimplência e cobrança", "texto": "Você ainda controla parcela no caderninho?", "destaque": "no caderninho?", "sub": "Parcelas e cobrança no mesmo lugar", "selo": "PARCELAS", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Você ainda controla parcela no caderninho?", "destaque": "no caderninho?", "size": 100, "dur": 3.3},
+ {"tipo": "lista", "tag": "O problema", "titulo": "O caderninho não avisa.", "destaque": "não avisa.", "itens": ["Parcela vencida esquecida", "Cobrança feita tarde demais", "Conversa constrangedora", "Caixa que não fecha"], "cor": "red", "dur": 3.6},
+ {"tipo": "numero", "tag": "Inadimplência", "numero": "6,7%", "texto": "é a média de inadimplência em consultórios.", "nota": "Parcela esquecida entra nessa conta.", "dur": 3.4},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "Orçamento aprovado, parcelas prontas.", "destaque": "parcelas prontas.", "itens": ["Parcelas geradas sozinhas", "Contas a receber em dia", "Caixa diário", "Funciona no celular"], "dur": 3.7},
+ {"tipo": "acoes", "tag": "Cobrança educada", "titulo": "Cobrar sem constrangimento.", "destaque": "sem constrangimento.", "itens": [["💬", "Lembrete da parcela", "WhatsApp"], ["⚠️", "Parcela vencida", "Cobrar"], ["💰", "Caixa do dia", "Fechar"]], "dur": 3.8},
+ {"tipo": "cta", "titulo": "Troque o caderninho por um sistema.", "sub": "Teste grátis por 7 dias, sem cartão", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
