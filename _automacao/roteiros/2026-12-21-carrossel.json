@@ -1,0 +1,81 @@
+{
+ "slides": [
+  {
+   "tipo": "hook",
+   "tag": "Planilha ou sistema?",
+   "texto": "Sua planilha não avisa nada. Quem lembra de tudo?",
+   "destaque": "Quem lembra de tudo?",
+   "size": 86,
+   "sub": "Prós e contras, sem torcida. E uma conta para decidir."
+  },
+  {
+   "tipo": "lista",
+   "tag": "Sendo justo com a planilha",
+   "titulo": "Ela faz bem:",
+   "itens": [
+    "Custo baixo",
+    "Liberdade total de colunas",
+    "Aprende no mesmo dia",
+    "Ótima para contas pontuais"
+   ],
+   "cor": "green"
+  },
+  {
+   "tipo": "lista",
+   "tag": "Onde ela começa a falhar",
+   "titulo": "Ela depende de alguém lembrar:",
+   "itens": [
+    "Nada acontece sozinho",
+    "Informação espalhada",
+    "Versões e fórmulas apagadas",
+    "Dado de paciente sem proteção"
+   ],
+   "cor": "red"
+  },
+  {
+   "tipo": "lista",
+   "tag": "Sistema também tem contras",
+   "titulo": "Antes de trocar, saiba:",
+   "itens": [
+    "Tem custo mensal",
+    "Exige implantação",
+    "A equipe precisa usar",
+    "Você segue o jeito dele"
+   ],
+   "cor": "gold"
+  },
+  {
+   "tipo": "numero",
+   "tag": "Conta 1: tempo da equipe",
+   "numero": "R$ 275/mês",
+   "texto": "Exemplo: 30 min por dia de tarefa manual, 22 dias, hora da recepção a R$ 25.",
+   "nota": "Exemplo ilustrativo do artigo. Faça a conta com os seus números."
+  },
+  {
+   "tipo": "numero",
+   "tag": "Conta 2: dinheiro que escapa",
+   "numero": "R$ 2.400",
+   "texto": "Exemplo: 3 orçamentos de R$ 1.200 sem retorno; retomar 2 deles.",
+   "nota": "Exemplo ilustrativo do artigo. Compare tempo + dinheiro com a mensalidade."
+  },
+  {
+   "tipo": "checks",
+   "tag": "No Gestor Dental PRO",
+   "titulo": "O sistema lembra por você:",
+   "itens": [
+    "Confirmação com mensagem pronta",
+    "Follow-up de orçamentos",
+    "Parcelas vencidas no painel",
+    "Prontuário no mesmo cadastro"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Decida com números, não com impressão.",
+   "destaque": "não com impressão.",
+   "sub": "Diagnóstico grátis do seu consultório em 1 minuto",
+   "botao": "Manda SISTEMA no Direct",
+   "rodape": "Teste grátis por 7 dias, sem cartão"
+  }
+ ]
+}
