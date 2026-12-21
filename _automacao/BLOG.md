@@ -59,7 +59,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 22. Lista de espera: como preencher horários vagos na agenda — 2026-12-18
 23. Controle de estoque no consultório odontológico — 2026-12-19
 24. Indicadores que todo consultório odontológico deveria acompanhar — 2026-12-20
-25. Planilha ou sistema para consultório odontológico? Prós e contras
+25. Planilha ou sistema para consultório odontológico? Prós e contras — 2026-12-21
 26. Como precificar prótese considerando o custo do laboratório
 27. Como definir o pró-labore do dentista dono do consultório
 28. Comissão de dentista: como calcular o repasse sem prejudicar a clínica
@@ -93,3 +93,4 @@ Montes Claros (MG) — 2026-12-17
 Londrina (PR) — 2026-12-18
 Maringá (PR) — 2026-12-19
 Curitiba (PR) — 2026-12-20
+Campo Grande (MS) — 2026-12-21
