@@ -1,0 +1,10 @@
+{"seed": 2212,
+ "capa": {"tag": "Faltas e confirmação", "texto": "Seu paciente esqueceu. Ou ninguém lembrou ele?", "destaque": "ninguém lembrou ele?", "sub": "Confirmação de consulta pelo WhatsApp", "selo": "FALTAS", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Seu paciente esqueceu. Ou ninguém lembrou ele?", "destaque": "ninguém lembrou ele?", "size": 96, "dur": 3.4},
+ {"tipo": "numero", "tag": "Por que faltam", "numero": "Nº 1", "texto": "motivo de falta: esquecimento.", "nota": "Não é desinteresse. É lembrete que não chegou.", "dur": 3.5},
+ {"tipo": "numero", "tag": "Pesquisa Conclínica", "numero": "42,2%", "texto": "das clínicas privadas têm dificuldade para confirmar consultas.", "nota": "Você não está sozinho nisso.", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Confirmar vira um clique.", "destaque": "um clique.", "itens": [["💬", "Mensagem pronta no WhatsApp", "Enviar"], ["✅", "Paciente confirmou", "Ok"], ["🔁", "Horário vago: lista de espera", "Encaixar"]], "dur": 3.9},
+ {"tipo": "checks", "tag": "Na agenda", "titulo": "Menos cadeira vazia.", "destaque": "cadeira vazia.", "itens": ["Confirmação por WhatsApp", "Lista de espera e encaixe", "Faltas no painel", "Funciona no celular"], "dur": 3.6},
+ {"tipo": "cta", "titulo": "Lembre o paciente antes que ele esqueça.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
