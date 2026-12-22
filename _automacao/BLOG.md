@@ -60,7 +60,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 23. Controle de estoque no consultório odontológico — 2026-12-19
 24. Indicadores que todo consultório odontológico deveria acompanhar — 2026-12-20
 25. Planilha ou sistema para consultório odontológico? Prós e contras — 2026-12-21
-26. Como precificar prótese considerando o custo do laboratório
+26. Como precificar prótese considerando o custo do laboratório — 2026-12-22
 27. Como definir o pró-labore do dentista dono do consultório
 28. Comissão de dentista: como calcular o repasse sem prejudicar a clínica
 29. Como organizar a recepção do consultório odontológico
@@ -94,3 +94,4 @@ Londrina (PR) — 2026-12-18
 Maringá (PR) — 2026-12-19
 Curitiba (PR) — 2026-12-20
 Campo Grande (MS) — 2026-12-21
+Brasília (DF) — 2026-12-22
