@@ -61,13 +61,13 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 24. Indicadores que todo consultório odontológico deveria acompanhar — 2026-12-20
 25. Planilha ou sistema para consultório odontológico? Prós e contras — 2026-12-21
 26. Como precificar prótese considerando o custo do laboratório — 2026-12-22
-27. Como definir o pró-labore do dentista dono do consultório
+27. Como definir o pró-labore do dentista dono do consultório — 2026-12-23
 28. Comissão de dentista: como calcular o repasse sem prejudicar a clínica
 29. Como organizar a recepção do consultório odontológico
 30. Primeira consulta odontológica: como converter avaliação em tratamento
 
 ## Cidades (marque com a data quando usar)
-Uberlândia (MG) · Uberaba (MG) · Araguari (MG) · Patos de Minas (MG) · Ituiutaba (MG) · Campinas (SP) · Piracicaba (SP) · Limeira (SP) · Americana (SP) · Sumaré (SP) · Jundiaí (SP) · Ribeirão Preto (SP) · Franca (SP) · São José do Rio Preto (SP) · Goiânia (GO) · Anápolis (GO) · Belo Horizonte (MG) · Contagem (MG) · Juiz de Fora (MG) · Montes Claros (MG) · Londrina (PR) · Maringá (PR) · Curitiba (PR) · Campo Grande (MS) · Brasília (DF)
+Uberlândia (MG) · Uberaba (MG) · Araguari (MG) · Patos de Minas (MG) · Ituiutaba (MG) · Campinas (SP) · Piracicaba (SP) · Limeira (SP) · Americana (SP) · Sumaré (SP) · Jundiaí (SP) · Ribeirão Preto (SP) · Franca (SP) · São José do Rio Preto (SP) · Goiânia (GO) · Anápolis (GO) · Belo Horizonte (MG) · Contagem (MG) · Juiz de Fora (MG) · Montes Claros (MG) · Londrina (PR) · Maringá (PR) · Curitiba (PR) · Campo Grande (MS) · Brasília (DF) · Sorocaba (SP) · Bauru (SP) · Araraquara (SP) · São Carlos (SP) · Presidente Prudente (SP)
 
 Registro de uso das cidades (uma por linha, `Cidade — AAAA-MM-DD`):
 Uberlândia (MG) — 2026-11-26
@@ -95,3 +95,4 @@ Maringá (PR) — 2026-12-19
 Curitiba (PR) — 2026-12-20
 Campo Grande (MS) — 2026-12-21
 Brasília (DF) — 2026-12-22
+Sorocaba (SP) — 2026-12-23
