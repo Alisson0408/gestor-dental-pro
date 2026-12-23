@@ -1,0 +1,10 @@
+{"seed": 2312,
+ "capa": {"tag": "Prontuário seguro", "texto": "Dá para apagar o que foi escrito no prontuário?", "destaque": "apagar", "sub": "Prontuário digital com evolução protegida", "selo": "PRONTUÁRIO", "size": 92},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Dá para apagar o que foi escrito no prontuário?", "destaque": "apagar", "size": 92, "dur": 3.4},
+ {"tipo": "lista", "tag": "Prontuário no papel", "titulo": "O risco que ninguém vê.", "itens": ["Folha que some", "Rasura sem registro", "Alergia esquecida na ficha", "Sem cópia de segurança"], "cor": "red", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Evolução não se apaga.", "destaque": "não se apaga.", "itens": [["📝", "Evolução clínica registrada", "Salva"], ["✏️", "Precisa corrigir?", "Retificar"], ["⚠️", "Anamnese: alerta de alergia", "Ver"]], "dur": 3.7},
+ {"tipo": "checks", "tag": "Tudo num lugar", "titulo": "Prontuário completo.", "destaque": "completo.", "itens": ["Odontograma", "Termos em PDF para assinar", "Recepção não vê dados de saúde", "Backup com um clique"], "dur": 3.6},
+ {"tipo": "numero", "tag": "Seus dados", "numero": "BR", "texto": "Dados guardados em servidores no Brasil.", "nota": "E acessa pelo celular também.", "dur": 3.0},
+ {"tipo": "cta", "titulo": "Prontuário que protege você e o paciente.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
