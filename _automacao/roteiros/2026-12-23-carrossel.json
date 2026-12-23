@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Pró-labore do dentista","texto":"Você tem salário ou tira \"o que sobra\"?","destaque":"\"o que sobra\"?","size":90,"sub":"Como definir quanto tirar do consultório, sem sufocar o caixa."},
+  {"tipo":"lista","tag":"Tirar o que sobra","titulo":"O problema de não ter valor fixo:","itens":["Não sabe se dá lucro","Caixa sem fôlego","Mês fraco aperta tudo","Vida pessoal sem plano"],"cor":"red"},
+  {"tipo":"lista","tag":"Não confunda","titulo":"São coisas diferentes:","itens":["Pró-labore: seu trabalho","Lucro: retorno do negócio","Pix solto: bagunça"],"cor":"gold"},
+  {"tipo":"barras","tag":"Passo 1: 3 meses de números","titulo":"Quanto sobra antes do pró-labore","barras":[["Mês A","R$ 16.800",78,"gold"],["Mês B","R$ 9.100",42,"red"],["Mês C","R$ 21.420",100,"green"]],"nota":"Exemplo ilustrativo do artigo (custos fixos de R$ 14.000)."},
+  {"tipo":"numero","tag":"Passo 2: olhe o mês fraco","numero":"≈ R$ 9.000","texto":"Pró-labore perto do mês mais fraco, não da média nem do melhor mês.","nota":"Exemplo: com R$ 15.000, o mês B ficaria quase R$ 6.000 no vermelho."},
+  {"tipo":"lista","tag":"O que sobra depois","titulo":"Uma regra para o lucro (exemplo):","itens":["30% reserva","20% reinvestimento","50% distribuição"],"cor":"green"},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"Números à vista para decidir:","itens":["Contas a receber e caixa diário","Parcelas vencidas no painel","Custo da hora clínica","Lucro por procedimento"]},
+  {"tipo":"cta","titulo":"Pró-labore é decisão, não acidente.","destaque":"não acidente.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Defina o valor junto com o seu contador"}
+ ]
+}
