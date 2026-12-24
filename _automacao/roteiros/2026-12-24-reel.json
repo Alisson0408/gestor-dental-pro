@@ -1,0 +1,10 @@
+{"seed": 2412,
+ "capa": {"tag": "Convênios e glosas", "texto": "Qual convênio mais glosa no seu consultório?", "destaque": "mais glosa", "sub": "Glosas e guias por operadora, no sistema", "selo": "GLOSAS", "size": 92},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Qual convênio mais glosa no seu consultório?", "destaque": "mais glosa", "size": 92, "dur": 3.4},
+ {"tipo": "lista", "tag": "Sem resposta", "titulo": "Se você não sabe, você paga.", "destaque": "você paga.", "itens": ["Glosa que ninguém confere", "Guia esquecida na gaveta", "Operadora que sempre paga menos", "Recurso que fica para depois"], "cor": "red", "dur": 3.7},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Glosas separadas por operadora.", "destaque": "por operadora.", "itens": [["⚠️", "Glosas da operadora A", "Recorrer"], ["⚠️", "Glosas da operadora B", "Recorrer"], ["📄", "Guias paradas há +30 dias", "Cobrar"]], "dur": 3.8},
+ {"tipo": "hook", "tag": "Na prática", "texto": "Você vê onde a glosa se repete. E age antes do prejuízo.", "destaque": "antes do prejuízo.", "size": 80, "dur": 3.4},
+ {"tipo": "checks", "tag": "Tudo no mesmo lugar", "titulo": "Convênio junto do financeiro.", "destaque": "do financeiro.", "itens": ["Glosas por operadora", "Guias paradas +30 dias", "Contas a receber", "Funciona no celular"], "dur": 3.3},
+ {"tipo": "cta", "titulo": "Atendeu? Então tem que receber.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
