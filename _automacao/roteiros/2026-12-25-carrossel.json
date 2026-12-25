@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Recepção do consultório","texto":"Sua recepção funciona ou só funciona \"de cabeça\"?","destaque":"\"de cabeça\"?","size":84,"sub":"Se a secretária falta uma semana, o consultório trava?"},
+  {"tipo":"lista","tag":"O que é da recepção","titulo":"5 frentes, cada uma com dono:","itens":["Agenda","Atendimento","Cadastro","Financeiro do dia","Pós-atendimento"],"cor":"gold"},
+  {"tipo":"checks","tag":"Rotina por escrito","titulo":"Abrir e fechar o dia:","itens":["Abrir: conferir agenda e quem não confirmou","Durante: registrar pagamento na hora","Durante: marcar o próximo passo","Fechar: confirmar as consultas de amanhã"]},
+  {"tipo":"lista","tag":"Roteiros prontos","titulo":"Texto padrão para:","itens":["Primeiro contato","Pergunta de preço","Confirmação de consulta","Remarcação (2 opções)","Atraso do paciente"],"cor":"green"},
+  {"tipo":"barras","tag":"Quanto custa a bagunça","titulo":"Faltas sem aviso, por mês","barras":[["Horários perdidos","R$ 7.200",100,"red"],["Recuperando metade","R$ 3.600",50,"green"]],"nota":"Exemplo do artigo: 12 consultas/dia, R$ 180, 2 faltas/dia, 20 dias úteis."},
+  {"tipo":"lista","tag":"Não misture","titulo":"Recepção x dentista:","itens":["Recepção: registra e avisa","Recepção: lista pendências","Dentista: negocia valores","Dentista: decide descontos"],"cor":"gold"},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A recepção trabalha num lugar só:","itens":["Confirmação por WhatsApp pronta","Lista de espera e encaixe","Follow-up de orçamentos","Perfil próprio para a recepção"]},
+  {"tipo":"cta","titulo":"Recepção organizada protege a agenda.","destaque":"protege a agenda.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
