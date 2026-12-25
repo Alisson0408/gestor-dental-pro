@@ -63,7 +63,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 26. Como precificar prótese considerando o custo do laboratório — 2026-12-22
 27. Como definir o pró-labore do dentista dono do consultório — 2026-12-23
 28. Comissão de dentista: como calcular o repasse sem prejudicar a clínica — 2026-12-24
-29. Como organizar a recepção do consultório odontológico
+29. Como organizar a recepção do consultório odontológico — 2026-12-25
 30. Primeira consulta odontológica: como converter avaliação em tratamento
 
 ## Cidades (marque com a data quando usar)
@@ -97,3 +97,4 @@ Campo Grande (MS) — 2026-12-21
 Brasília (DF) — 2026-12-22
 Sorocaba (SP) — 2026-12-23
 Bauru (SP) — 2026-12-24
+Araraquara (SP) — 2026-12-25
