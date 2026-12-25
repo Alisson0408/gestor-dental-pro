@@ -1,0 +1,10 @@
+{"seed": 2512,
+ "capa": {"tag": "Retorno de pacientes", "texto": "Seu paciente sumiu ou você parou de chamar?", "destaque": "parou de chamar?", "sub": "Pacientes inativos viram ação do dia, no sistema", "selo": "RETORNO", "size": 92},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Seu paciente sumiu ou você parou de chamar?", "destaque": "parou de chamar?", "size": 92, "dur": 3.4},
+ {"tipo": "lista", "tag": "Onde ele se perde", "titulo": "Ninguém avisa que já passou do tempo.", "destaque": "passou do tempo.", "itens": ["Tratamento terminou e acabou", "Retorno sem data marcada", "Ninguém sabe quem não volta", "Agenda esperando paciente novo"], "cor": "red", "dur": 3.7},
+ {"tipo": "hook", "tag": "Na prática", "texto": "A lista de quem voltar já está nas suas fichas.", "destaque": "nas suas fichas.", "size": 84, "dur": 3.3},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "O sistema mostra quem sumiu.", "destaque": "quem sumiu.", "itens": [["🔁", "Pacientes inativos", "Chamar"], ["💬", "Mensagem pronta no WhatsApp", "Enviar"], ["📅", "Horário vago na agenda", "Encaixar"]], "dur": 3.7},
+ {"tipo": "checks", "tag": "Tudo no mesmo lugar", "titulo": "Do contato ao horário marcado.", "destaque": "horário marcado.", "itens": ["Retorno de pacientes inativos", "Lista de ações do dia", "Agenda com confirmação", "Funciona no celular"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "Comece o ano chamando quem já confia em você.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
