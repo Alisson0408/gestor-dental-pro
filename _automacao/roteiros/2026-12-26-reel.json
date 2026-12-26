@@ -1,0 +1,10 @@
+{"seed": 2612,
+ "capa": {"tag": "Orçamentos parados", "texto": "Seu retorno de orçamento tem data marcada?", "destaque": "data marcada?", "sub": "Follow-up em 3, 7, 15 e 30 dias, no sistema", "selo": "ORÇAMENTOS", "size": 92},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Seu retorno de orçamento tem data marcada?", "destaque": "data marcada?", "size": 92, "dur": 3.4},
+ {"tipo": "barras", "tag": "O tempo conta", "titulo": "Quanto antes, maior a chance.", "barras": [["Até 15 dias", "50% a 70%", 70, "green"], ["Depois de 30 dias", "menos de 10%", 9, "red"]], "nota": "Chance de fechar um orçamento retomado", "dur": 3.6},
+ {"tipo": "lista", "tag": "Onde ele se perde", "titulo": "“Vou pensar” sem dia para voltar.", "destaque": "dia para voltar.", "itens": ["Ninguém anotou a data", "Cada um lembra de um jeito", "A semana passa e esfria", "O paciente fecha em outro lugar"], "cor": "red", "dur": 3.7},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "O sistema marca o próximo contato.", "destaque": "próximo contato.", "itens": [["3️⃣", "Follow-up de 3 dias", "Chamar"], ["7️⃣", "Follow-up de 7 dias", "Chamar"], ["📋", "Parados há +7 dias", "Ver"]], "dur": 3.5},
+ {"tipo": "checks", "tag": "Funil de orçamentos", "titulo": "Do “vou pensar” ao tratamento.", "destaque": "ao tratamento.", "itens": ["Lembretes em 3, 7, 15 e 30 dias", "Lista de ações do dia", "Aprovado gera as parcelas", "Funciona no celular"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "Chame de volta antes que esfrie.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.3}
+]}
