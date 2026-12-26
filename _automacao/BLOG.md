@@ -64,7 +64,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 27. Como definir o pró-labore do dentista dono do consultório — 2026-12-23
 28. Comissão de dentista: como calcular o repasse sem prejudicar a clínica — 2026-12-24
 29. Como organizar a recepção do consultório odontológico — 2026-12-25
-30. Primeira consulta odontológica: como converter avaliação em tratamento
+30. Primeira consulta odontológica: como converter avaliação em tratamento — 2026-12-26
 
 ## Cidades (marque com a data quando usar)
 Uberlândia (MG) · Uberaba (MG) · Araguari (MG) · Patos de Minas (MG) · Ituiutaba (MG) · Campinas (SP) · Piracicaba (SP) · Limeira (SP) · Americana (SP) · Sumaré (SP) · Jundiaí (SP) · Ribeirão Preto (SP) · Franca (SP) · São José do Rio Preto (SP) · Goiânia (GO) · Anápolis (GO) · Belo Horizonte (MG) · Contagem (MG) · Juiz de Fora (MG) · Montes Claros (MG) · Londrina (PR) · Maringá (PR) · Curitiba (PR) · Campo Grande (MS) · Brasília (DF) · Sorocaba (SP) · Bauru (SP) · Araraquara (SP) · São Carlos (SP) · Presidente Prudente (SP)
@@ -98,3 +98,4 @@ Brasília (DF) — 2026-12-22
 Sorocaba (SP) — 2026-12-23
 Bauru (SP) — 2026-12-24
 Araraquara (SP) — 2026-12-25
+São Carlos (SP) — 2026-12-26
