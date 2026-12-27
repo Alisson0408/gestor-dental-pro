@@ -1,0 +1,10 @@
+{"seed": 2712,
+ "capa": {"tag": "Mitos", "texto": "Consultório pequeno precisa de sistema?", "destaque": "precisa de sistema?", "sub": "Quanto menor a equipe, mais coisa fica na sua cabeça", "selo": "MITOS", "size": 92},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Consultório pequeno precisa de sistema?", "destaque": "precisa de sistema?", "size": 92, "dur": 3.2},
+ {"tipo": "lista", "tag": "Equipe pequena", "titulo": "Quem faz tudo, esquece algo.", "destaque": "esquece algo.", "itens": ["Confirmar as consultas", "Voltar no orçamento", "Cobrar a parcela vencida", "Chamar paciente antigo"], "cor": "red", "dur": 3.7},
+ {"tipo": "numero", "tag": "Pesquisa Conclínica", "numero": "42,2%", "texto": "das clínicas privadas têm dificuldade para confirmar consultas.", "nota": "Não é questão de tamanho. É de lembrete.", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "O sistema lembra por você.", "destaque": "lembra por você.", "itens": [["📅", "Confirmar amanhã no WhatsApp", "Enviar"], ["📋", "Orçamento parado +7 dias", "Chamar"], ["💰", "Parcela vencida", "Cobrar"]], "dur": 3.6},
+ {"tipo": "checks", "tag": "Do seu tamanho", "titulo": "Sem estrutura de clínica grande.", "destaque": "clínica grande.", "itens": ["A partir de R$ 129/mês, no Pix", "Sem fidelidade", "Funciona no celular", "7 dias grátis, sem cartão"], "dur": 3.5},
+ {"tipo": "cta", "titulo": "Pequeno também pode ser organizado.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.1}
+]}
