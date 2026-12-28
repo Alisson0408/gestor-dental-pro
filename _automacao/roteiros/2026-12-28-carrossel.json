@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Planejamento anual","texto":"\"Ano que vem vai ser diferente.\" Com qual plano?","destaque":"Com qual plano?","size":84,"sub":"Sem plano no papel, em março ninguém lembra das promessas."},
+  {"tipo":"checks","tag":"Passo 1: balanço do ano","titulo":"Levante estes números:","itens":["Faturamento de cada mês","Custos fixos e variáveis","Ticket médio","Orçamentos aprovados","Faltas e valores em atraso"]},
+  {"tipo":"lista","tag":"Passo 2: poucas metas","titulo":"De 2 a 4 metas, com número e prazo:","itens":["Reduzir faltas","Aprovar mais orçamentos","Reserva p/ meses fracos","Pró-labore fixo"],"cor":"gold"},
+  {"tipo":"numero","tag":"Passo 3: meta da semana","numero":"+R$ 4 mil","texto":"Crescer 10%: de R$ 40 mil para R$ 44 mil por mês.","nota":"Exemplo do artigo. Caminho A: 2 a 3 atendimentos a mais por semana."},
+  {"tipo":"barras","tag":"Caminho B (exemplo)","titulo":"Aprovar mais orçamentos","barras":[["Aprovando 50%","R$ 30.000",83,"gold"],["Aprovando 60%","R$ 36.000",100,"green"]],"nota":"Exemplo do artigo: 40 orçamentos/mês, valor médio de R$ 1.500."},
+  {"tipo":"lista","tag":"Passos 4 e 5: calendário","titulo":"O ano no calendário:","itens":["Jan: preços e reserva","Fev–mar: recall de antigos","Trimestre: 1h de revisão","Todo mês: 30 min de números"],"cor":"green"},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"Os números do mês num lugar só:","itens":["Contas a receber e caixa diário","Follow-up de orçamentos","Lista de espera e encaixe","Retorno de pacientes inativos"]},
+  {"tipo":"cta","titulo":"Plano no papel tira você do escuro.","destaque":"tira você do escuro.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
