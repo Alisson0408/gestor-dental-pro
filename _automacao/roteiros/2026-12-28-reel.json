@@ -1,0 +1,10 @@
+{"seed": 2812,
+ "capa": {"tag": "Bastidores do sistema", "texto": "Ainda faz receita e atestado à mão?", "destaque": "à mão?", "sub": "Os documentos do atendimento saem prontos em PDF", "selo": "BASTIDORES", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Ainda faz receita e atestado à mão?", "destaque": "à mão?", "size": 96, "dur": 3.2},
+ {"tipo": "lista", "tag": "Fim de atendimento", "titulo": "Papel solto, letra corrida.", "destaque": "letra corrida.", "itens": ["Receita no bloquinho", "Atestado no Word", "Declaração improvisada", "Nada fica no prontuário"], "cor": "red", "dur": 3.7},
+ {"tipo": "checks", "tag": "Gestor Dental PRO", "titulo": "Sai pronto em PDF.", "destaque": "pronto em PDF.", "itens": ["Receituário simples", "Antibiótico e controle especial", "Atestado e comparecimento", "Exame e encaminhamento"], "dur": 3.8},
+ {"tipo": "acoes", "tag": "Novidade", "titulo": "E fica registrado sozinho.", "destaque": "registrado sozinho.", "itens": [["📄", "Receituário gerado", "PDF"], ["🩺", "Anotado na evolução clínica", "OK"], ["🔒", "CID só se o paciente autorizar", "OK"]], "dur": 3.8},
+ {"tipo": "checks", "tag": "Para testar", "titulo": "Sem compromisso.", "destaque": "compromisso.", "itens": ["7 dias grátis, sem cartão", "A partir de R$ 129/mês, no Pix", "Sem fidelidade", "Funciona no celular"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "Menos papel, mais atendimento.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.1}
+]}
