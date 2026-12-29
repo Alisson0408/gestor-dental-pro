@@ -1,0 +1,10 @@
+{"seed": 2912,
+ "capa": {"tag": "Inadimplência", "texto": "Você atendeu. O dinheiro entrou?", "destaque": "entrou?", "sub": "Parcela vencida não pode depender da sua memória", "selo": "COBRANÇA", "size": 110},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Você atendeu. O dinheiro entrou?", "destaque": "entrou?", "size": 104, "dur": 3.2},
+ {"tipo": "numero", "tag": "Média nos consultórios", "numero": "6,7%", "texto": "é a inadimplência média em consultórios.", "nota": "Você sabe quanto disso está no seu consultório?", "dur": 3.8},
+ {"tipo": "lista", "tag": "Onde trava", "titulo": "Cobrar fica para depois.", "destaque": "para depois.", "itens": ["Parcela vence sem aviso", "Recepção sem graça de cobrar", "Controle no caderno", "Caixa não fecha"], "cor": "red", "dur": 3.7},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Cobrança educada, pronta.", "destaque": "pronta.", "itens": [["📅", "Parcelas geradas no orçamento", "OK"], ["⚠️", "Parcela vencida no painel", "VER"], ["💬", "Mensagem pronta no WhatsApp", "ENVIAR"]], "dur": 3.9},
+ {"tipo": "checks", "tag": "Para testar", "titulo": "Sem compromisso.", "destaque": "compromisso.", "itens": ["7 dias grátis, sem cartão", "A partir de R$ 129/mês, no Pix", "Sem fidelidade", "Funciona no celular"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "Atendeu? Recebeu.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.1}
+]}
