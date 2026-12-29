@@ -67,6 +67,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 30. Primeira consulta odontológica: como converter avaliação em tratamento — 2026-12-26
 31. Meses fracos no consultório odontológico: como se preparar para janeiro — 2026-12-27
 32. Planejamento anual do consultório odontológico: passo a passo — 2026-12-28
+33. Meta de faturamento do consultório odontológico: como calcular — 2026-12-29
 
 ## Cidades (marque com a data quando usar)
 Uberlândia (MG) · Uberaba (MG) · Araguari (MG) · Patos de Minas (MG) · Ituiutaba (MG) · Campinas (SP) · Piracicaba (SP) · Limeira (SP) · Americana (SP) · Sumaré (SP) · Jundiaí (SP) · Ribeirão Preto (SP) · Franca (SP) · São José do Rio Preto (SP) · Goiânia (GO) · Anápolis (GO) · Belo Horizonte (MG) · Contagem (MG) · Juiz de Fora (MG) · Montes Claros (MG) · Londrina (PR) · Maringá (PR) · Curitiba (PR) · Campo Grande (MS) · Brasília (DF) · Sorocaba (SP) · Bauru (SP) · Araraquara (SP) · São Carlos (SP) · Presidente Prudente (SP) · Rio Claro (SP) · Indaiatuba (SP) · Hortolândia (SP) · Mogi Guaçu (SP) · Santa Bárbara d'Oeste (SP) · Itapetininga (SP) · Marília (SP) · Araçatuba (SP) · Varginha (MG) · Poços de Caldas (MG)
@@ -103,3 +104,4 @@ Araraquara (SP) — 2026-12-25
 São Carlos (SP) — 2026-12-26
 Presidente Prudente (SP) — 2026-12-27
 Rio Claro (SP) — 2026-12-28
+Indaiatuba (SP) — 2026-12-29
