@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Organização da agenda","texto":"Agenda cheia não é agenda organizada.","destaque":"agenda organizada.","size":88,"sub":"Atrasos em cascata e buracos de 20 minutos: o mês lota e rende pouco."},
+  {"tipo":"numero","tag":"O custo dos buracos","numero":"R$ 3.750","texto":"por mês de estrutura paga sem nenhum atendimento.","nota":"Exemplo do artigo: 15 min sobrando 5x por dia, 20 dias = 25 h; hora clínica de R$ 150."},
+  {"tipo":"checks","tag":"Passo 1: tempo real","titulo":"Meça do paciente sentar à cadeira pronta:","itens":["O procedimento em si","Anestesia e espera do efeito","Orientações finais","Limpeza e preparo da cadeira"]},
+  {"tipo":"lista","tag":"Passo 2: blocos","titulo":"Divida o dia em blocos:","itens":["Longos: cirurgia, canal","Curtos: avaliação, retorno","1 encaixe por período"],"cor":"gold"},
+  {"tipo":"lista","tag":"Passo 3: margem","titulo":"Folga para os atrasos:","itens":["5 a 10 min após os longos","Um curto depois de um longo","O mais complexo nunca no fim"],"cor":"green"},
+  {"tipo":"checks","tag":"Passos 4 a 7","titulo":"Confirme, encaixe e combine:","itens":["Confirmação na véspera","Lista de espera ativa","Regras escritas p/ recepção","Ocupação revisada todo mês"]},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A agenda já ajuda na parte chata:","itens":["Confirmação por WhatsApp","Lista de espera e encaixe","Ações do dia na tela","Funciona no celular"]},
+  {"tipo":"cta","titulo":"Cada hora da cadeira conta.","destaque":"conta.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
