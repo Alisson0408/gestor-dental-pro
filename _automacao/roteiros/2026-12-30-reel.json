@@ -1,0 +1,10 @@
+{"seed": 3012,
+ "capa": {"tag": "Segurança dos dados", "texto": "Se o computador queimar hoje, o que você perde?", "destaque": "o que você perde?", "sub": "Prontuário, agenda e financeiro não podem morar numa máquina só", "selo": "BACKUP", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Se o computador queimar hoje, o que você perde?", "destaque": "o que você perde?", "size": 96, "dur": 3.4},
+ {"tipo": "lista", "tag": "Pense bem", "titulo": "Tudo guardado num lugar só?", "destaque": "lugar só?", "itens": ["Fichas e anamneses", "Odontogramas", "Evoluções clínicas", "Agenda e financeiro"], "cor": "red", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "Segurança sem complicação.", "destaque": "sem complicação.", "itens": [["☁️", "Sistema online, dados no Brasil", "OK"], ["💾", "Backup com um clique", "SALVAR"], ["🔒", "Recepção não vê dado de saúde", "OK"]], "dur": 3.9},
+ {"tipo": "checks", "tag": "Prontuário", "titulo": "Registro que protege você.", "destaque": "protege você.", "itens": ["Evolução não pode ser apagada", "Alerta de alergia na anamnese", "Termos em PDF para assinar", "Funciona no celular"], "dur": 3.7},
+ {"tipo": "checks", "tag": "Para testar", "titulo": "Sem compromisso.", "destaque": "compromisso.", "itens": ["7 dias grátis, sem cartão", "A partir de R$ 129/mês, no Pix", "Sem fidelidade", "Manual completo no sistema"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "Seus dados, protegidos.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.1}
+]}
