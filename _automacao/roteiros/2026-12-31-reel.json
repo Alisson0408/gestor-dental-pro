@@ -1,0 +1,10 @@
+{"seed": 3112,
+ "capa": {"tag": "Preço em 2027", "texto": "Vai reajustar o preço em 2027? Faça a conta antes.", "destaque": "Faça a conta antes.", "sub": "Reajuste no chute pode deixar procedimento no prejuízo", "selo": "REAJUSTE", "size": 96},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Vai reajustar o preço em 2027? Faça a conta antes.", "destaque": "Faça a conta antes.", "size": 92, "dur": 3.5},
+ {"tipo": "lista", "tag": "Reajuste no chute", "titulo": "O erro mais comum:", "destaque": "mais comum:", "itens": ["Aumentar tudo igual", "Copiar o preço do vizinho", "Não saber o custo real", "Desconto sem regra"], "cor": "red", "dur": 3.6},
+ {"tipo": "acoes", "tag": "Gestor Dental PRO", "titulo": "A conta pronta no sistema.", "destaque": "pronta no sistema.", "itens": [["⏱️", "Custo da sua hora clínica", "VER"], ["📊", "Lucro por procedimento", "VER"], ["🛑", "Preço mínimo de cada um", "VER"]], "dur": 3.9},
+ {"tipo": "checks", "tag": "Análise de mercado", "titulo": "Seu preço x a sua região.", "destaque": "a sua região.", "itens": ["Compara com o custo real", "Mostra a faixa da região", "Visão do consultório", "E do dentista comissionado"], "dur": 3.7},
+ {"tipo": "checks", "tag": "Para testar", "titulo": "Sem compromisso.", "destaque": "compromisso.", "itens": ["7 dias grátis, sem cartão", "A partir de R$ 129/mês, no Pix", "Sem fidelidade", "Funciona no celular"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "2027 com preço que dá lucro.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.2}
+]}
