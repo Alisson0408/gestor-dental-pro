@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"tipo":"hook","tag":"Reajuste de preços","texto":"Não reajustar também é uma decisão.","destaque":"também é uma decisão.","size":88,"sub":"Se o custo sobe e o preço fica igual, a diferença sai do seu lucro. Todo mês."},
+  {"tipo":"numero","tag":"A margem que some","numero":"24% → 15,6%","texto":"de margem numa restauração de R$ 250 quando os custos sobem.","nota":"Exemplo do artigo: material +15% (R$ 40→46) e hora clínica +10% (R$ 150→165)."},
+  {"tipo":"checks","tag":"Passo 1: seus custos","titulo":"Compare com um ano atrás:","itens":["Aluguel, equipe, contador","Energia, manutenção","Seu pró-labore","Materiais e laboratório"]},
+  {"tipo":"lista","tag":"Passo 2: a conta","titulo":"Preço que mantém a margem:","itens":["Mesmo lucro: R$ 271 (+8,4%)","Mesma margem: ~R$ 278 (+11%)","Arredondado: R$ 280"],"cor":"gold"},
+  {"tipo":"lista","tag":"Passos 3 e 4","titulo":"Compare e aplique com critério:","itens":["Veja a faixa da sua região","Reajuste por procedimento","Escalone se o salto for grande","Defina a data da nova tabela"],"cor":"green"},
+  {"tipo":"checks","tag":"Passos 5 e 6","titulo":"Respeite e comunique:","itens":["Orçamento aprovado se mantém","Validade escrita (ex.: 30 dias)","Recepção avisada antes","Sem pedir desculpas"]},
+  {"tipo":"checks","tag":"No Gestor Dental PRO","titulo":"A conta já vem pronta:","itens":["Custo da hora clínica","Lucro por procedimento","Preço mínimo","Análise de mercado da região"]},
+  {"tipo":"cta","titulo":"Reajuste com conta, não no chute.","destaque":"não no chute.","sub":"Diagnóstico grátis do seu consultório em 1 minuto","botao":"Manda SISTEMA no Direct","rodape":"Teste grátis por 7 dias, sem cartão"}
+ ]
+}
