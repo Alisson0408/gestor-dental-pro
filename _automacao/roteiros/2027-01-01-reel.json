@@ -1,0 +1,10 @@
+{"seed": 1017,
+ "capa": {"tag": "Começo de 2027", "texto": "Ano novo no consultório: o que olhar primeiro?", "destaque": "o que olhar primeiro?", "sub": "4 pontos onde o dinheiro escapa sem você ver", "selo": "ROTINA DO DONO", "size": 100},
+ "cenas": [
+ {"tipo": "hook", "tag": "🦷 Para dentistas", "texto": "Ano novo no consultório: o que olhar primeiro?", "destaque": "o que olhar primeiro?", "size": 94, "dur": 3.5},
+ {"tipo": "lista", "tag": "Painel dinheiro escapando", "titulo": "Onde o dinheiro escapa:", "destaque": "escapa:", "itens": ["Faltas na agenda", "Orçamentos parados +7 dias", "Parcelas vencidas", "Glosas de convênio"], "cor": "red", "dur": 3.8},
+ {"tipo": "acoes", "tag": "Lista de ações do dia", "titulo": "Toda manhã, o que fazer.", "destaque": "o que fazer.", "itens": [["📅", "Confirmar consultas", "WHATSAPP"], ["📝", "Retomar orçamentos", "FOLLOW-UP"], ["💬", "Cobrar com educação", "WHATSAPP"]], "dur": 3.9},
+ {"tipo": "numero", "tag": "Orçamento parado", "numero": "15 dias", "texto": "Retomado em até 15 dias: 50% a 70% de chance de fechar.", "nota": "Depois de 30 dias, menos de 10%.", "dur": 3.8},
+ {"tipo": "checks", "tag": "Para testar", "titulo": "Sem compromisso.", "destaque": "compromisso.", "itens": ["7 dias grátis, sem cartão", "A partir de R$ 129/mês, no Pix", "Sem fidelidade", "Funciona no celular"], "dur": 3.4},
+ {"tipo": "cta", "titulo": "2027 começa com o painel certo.", "sub": "Diagnóstico grátis do seu consultório em 1 minuto", "botao": "Manda SISTEMA no Direct", "dur": 3.2}
+]}
