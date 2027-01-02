@@ -71,6 +71,7 @@ Objetivo: trazer dentistas para o Gestor Dental PRO **sem gastar com anúncios**
 34. Como organizar a agenda do consultório odontológico — 2026-12-30
 35. Fechamento de caixa diário no consultório odontológico — 2026-12-31
 36. Reajuste de preços no consultório odontológico: quanto e como fazer — 2027-01-01
+37. Separar finanças pessoais e do consultório odontológico: como fazer — 2027-01-02
 
 ## Cidades (marque com a data quando usar)
 Uberlândia (MG) · Uberaba (MG) · Araguari (MG) · Patos de Minas (MG) · Ituiutaba (MG) · Campinas (SP) · Piracicaba (SP) · Limeira (SP) · Americana (SP) · Sumaré (SP) · Jundiaí (SP) · Ribeirão Preto (SP) · Franca (SP) · São José do Rio Preto (SP) · Goiânia (GO) · Anápolis (GO) · Belo Horizonte (MG) · Contagem (MG) · Juiz de Fora (MG) · Montes Claros (MG) · Londrina (PR) · Maringá (PR) · Curitiba (PR) · Campo Grande (MS) · Brasília (DF) · Sorocaba (SP) · Bauru (SP) · Araraquara (SP) · São Carlos (SP) · Presidente Prudente (SP) · Rio Claro (SP) · Indaiatuba (SP) · Hortolândia (SP) · Mogi Guaçu (SP) · Santa Bárbara d'Oeste (SP) · Itapetininga (SP) · Marília (SP) · Araçatuba (SP) · Varginha (MG) · Poços de Caldas (MG)
@@ -111,3 +112,4 @@ Indaiatuba (SP) — 2026-12-29
 Hortolândia (SP) — 2026-12-30
 Mogi Guaçu (SP) — 2026-12-31
 Santa Bárbara d'Oeste (SP) — 2027-01-01
+Itapetininga (SP) — 2027-01-02
